@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.15.0-rc.1` (2026-11-03)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 19
 
 ## Popularity
 
-- **Stars**: 4,459 · **Forks**: 1,825 · **Open issues**: 3,859 · **Contributors**: 1,035
+- **Stars**: 4,476 · **Forks**: 1,839 · **Open issues**: 3,860 · **Contributors**: 1,037
 
 ## Totals (cumulative)
 
-- **Releases**: 287 · **Merged PRs**: 9484 · **Open PRs**: 30 · **Closed issues**: 3712 · **Open issues**: 147 · **Commits**: 15906
+- **Releases**: 287 · **Merged PRs**: 9486 · **Open PRs**: 29 · **Closed issues**: 3714 · **Open issues**: 146 · **Commits**: 15908
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 6 | 128 | 13 | 3 | 10 | 140 |
-| last60d | 2026-10-02 | 8 | 210 | 19 | 28 | 13 | 308 |
-| 90d | 2026-09-02 | 10 | 309 | 19 | 42 | 14 | 439 |
-| last180d | 2026-06-04 | 23 | 645 | 28 | 66 | 21 | 917 |
-| 360d | 2025-12-06 | 47 | 1172 | 29 | 138 | 32 | 1622 |
-| last720d | 2024-12-11 | 93 | 2349 | 29 | 357 | 61 | 3423 |
+| 30d | 2026-11-02 | 6 | 116 | 11 | 5 | 9 | 142 |
+| last60d | 2026-10-03 | 8 | 211 | 18 | 30 | 12 | 310 |
+| 90d | 2026-09-03 | 10 | 303 | 18 | 44 | 13 | 441 |
+| last180d | 2026-06-05 | 23 | 645 | 27 | 67 | 20 | 919 |
+| 360d | 2025-12-07 | 47 | 1174 | 28 | 140 | 31 | 1624 |
+| last720d | 2024-12-12 | 93 | 2349 | 28 | 359 | 60 | 3421 |
 
 ## Release assets
 
@@ -98,4 +98,4 @@ Install metadata for cluster-api lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:57:47Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:19:05Z._
