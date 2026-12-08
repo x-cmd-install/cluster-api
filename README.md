@@ -14,11 +14,11 @@ x install cluster-api
 
 ## Code insight
 
-Total: **449,143** lines of code across **1696** files in the top 5 languages.
+Total: **449,975** lines of code across **1696** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 366,442 | 65,405 | 45,878 | 1340 |
+| Go | 367,274 | 65,433 | 45,895 | 1340 |
 | Yaml | 59,338 | 513 | 500 | 313 |
 | Json | 19,494 | 0 | 0 | 6 |
 | Makefile | 1,196 | 171 | 297 | 2 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.15.0-rc.1` (2026-11-03)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-07
 - **Assets in release**: 19
 
 ## Popularity
 
-- **Stars**: 4,488 · **Forks**: 1,857 · **Open issues**: 3,859 · **Contributors**: 1,039
+- **Stars**: 4,489 · **Forks**: 1,745 · **Open issues**: 3,859 · **Contributors**: 1,042
 
 ## Totals (cumulative)
 
-- **Releases**: 287 · **Merged PRs**: 9494 · **Open PRs**: 31 · **Closed issues**: 3714 · **Open issues**: 145 · **Commits**: 15920
+- **Releases**: 287 · **Merged PRs**: 9502 · **Open PRs**: 28 · **Closed issues**: 3715 · **Open issues**: 144 · **Commits**: 15931
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 3 | 107 | 14 | 4 | 9 | 105 |
-| last60d | 2026-10-07 | 8 | 202 | 19 | 24 | 11 | 289 |
-| 90d | 2026-09-07 | 10 | 300 | 20 | 41 | 13 | 415 |
-| last180d | 2026-06-09 | 23 | 637 | 29 | 67 | 19 | 899 |
-| 360d | 2025-12-11 | 44 | 1154 | 30 | 138 | 30 | 1606 |
-| last720d | 2024-12-16 | 93 | 2350 | 30 | 358 | 59 | 3425 |
+| 30d | 2026-11-08 | 3 | 113 | 13 | 5 | 8 | 116 |
+| last60d | 2026-10-09 | 6 | 200 | 16 | 23 | 10 | 301 |
+| 90d | 2026-09-09 | 8 | 297 | 17 | 42 | 12 | 428 |
+| last180d | 2026-06-11 | 23 | 643 | 26 | 67 | 17 | 912 |
+| 360d | 2025-12-13 | 44 | 1161 | 27 | 139 | 29 | 1619 |
+| last720d | 2024-12-18 | 92 | 2338 | 27 | 358 | 58 | 3413 |
 
 ## Release assets
 
@@ -98,4 +98,4 @@ Install metadata for cluster-api lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:08:09Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:37:31Z._
