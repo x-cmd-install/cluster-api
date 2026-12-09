@@ -14,7 +14,7 @@ x install cluster-api
 
 ## Code insight
 
-Total: **449,975** lines of code across **1696** files in the top 5 languages.
+Total: **449,972** lines of code across **1696** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -22,7 +22,7 @@ Total: **449,975** lines of code across **1696** files in the top 5 languages.
 | Yaml | 59,338 | 513 | 500 | 313 |
 | Json | 19,494 | 0 | 0 | 6 |
 | Makefile | 1,196 | 171 | 297 | 2 |
-| Sh | 1,176 | 769 | 382 | 35 |
+| Sh | 1,173 | 769 | 382 | 35 |
 
 ## OpenSSF Scorecard
 
@@ -42,52 +42,52 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.15.0-rc.1` (2026-11-03)
-- **Last commit**: 2026-12-07
+- **Latest**: `v1.15.0` (2026-12-08)
+- **Last commit**: 2026-12-09
 - **Assets in release**: 19
 
 ## Popularity
 
-- **Stars**: 4,489 · **Forks**: 1,745 · **Open issues**: 3,859 · **Contributors**: 1,042
+- **Stars**: 4,491 · **Forks**: 1,724 · **Open issues**: 3,860 · **Contributors**: 1,042
 
 ## Totals (cumulative)
 
-- **Releases**: 287 · **Merged PRs**: 9502 · **Open PRs**: 28 · **Closed issues**: 3715 · **Open issues**: 144 · **Commits**: 15931
+- **Releases**: 290 · **Merged PRs**: 9512 · **Open PRs**: 28 · **Closed issues**: 3715 · **Open issues**: 145 · **Commits**: 15943
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 3 | 113 | 13 | 5 | 8 | 116 |
-| last60d | 2026-10-09 | 6 | 200 | 16 | 23 | 10 | 301 |
-| 90d | 2026-09-09 | 8 | 297 | 17 | 42 | 12 | 428 |
-| last180d | 2026-06-11 | 23 | 643 | 26 | 67 | 17 | 912 |
-| 360d | 2025-12-13 | 44 | 1161 | 27 | 139 | 29 | 1619 |
-| last720d | 2024-12-18 | 92 | 2338 | 27 | 358 | 58 | 3413 |
+| 30d | 2026-11-09 | 6 | 117 | 13 | 5 | 9 | 128 |
+| last60d | 2026-10-10 | 9 | 208 | 16 | 23 | 11 | 313 |
+| 90d | 2026-09-10 | 11 | 307 | 17 | 39 | 13 | 440 |
+| last180d | 2026-06-12 | 26 | 653 | 26 | 67 | 18 | 924 |
+| 360d | 2025-12-14 | 47 | 1171 | 27 | 139 | 30 | 1631 |
+| last720d | 2024-12-19 | 95 | 2344 | 27 | 358 | 59 | 3423 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [bootstrap-components.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/bootstrap-components.yaml) | 585.2 KiB | `other` |
-| [cluster-api-components.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/cluster-api-components.yaml) | 2.4 MiB | `other` |
-| [cluster-template-development-mp.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/cluster-template-development-mp.yaml) | 926 B | `other` |
-| [cluster-template-development.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/cluster-template-development.yaml) | 932 B | `other` |
-| [cluster-template-in-memory.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/cluster-template-in-memory.yaml) | 634 B | `other` |
-| [clusterclass-in-memory.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/clusterclass-in-memory.yaml) | 4.7 KiB | `other` |
-| [clusterclass-quick-start.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/clusterclass-quick-start.yaml) | 12.3 KiB | `other` |
-| [clusterctl-darwin-amd64](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/clusterctl-darwin-amd64) | 34.0 MiB | `native/darwin/x64` |
-| [clusterctl-darwin-arm64](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/clusterctl-darwin-arm64) | 31.9 MiB | `native/darwin/arm64` |
-| [clusterctl-linux-amd64](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/clusterctl-linux-amd64) | 33.4 MiB | `native/linux/x64` |
-| [clusterctl-linux-arm64](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/clusterctl-linux-arm64) | 31.1 MiB | `native/linux/arm64` |
-| [clusterctl-linux-ppc64le](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/clusterctl-linux-ppc64le) | 32.9 MiB | `other` |
-| [clusterctl-windows-amd64.exe](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/clusterctl-windows-amd64.exe) | 34.1 MiB | `native/win/x64` |
-| [control-plane-components.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/control-plane-components.yaml) | 719.6 KiB | `other` |
-| [core-components.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/core-components.yaml) | 1.1 MiB | `other` |
-| [infrastructure-components-development.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/infrastructure-components-development.yaml) | 290.4 KiB | `other` |
-| [metadata.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/metadata.yaml) | 1.0 KiB | `other` |
-| [runtime-extension-components-development.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/runtime-extension-components-development.yaml) | 5.4 KiB | `other` |
-| [runtime-sdk-openapi.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/runtime-sdk-openapi.yaml) | 259.4 KiB | `other` |
+| [bootstrap-components.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/bootstrap-components.yaml) | 589.5 KiB | `other` |
+| [cluster-api-components.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/cluster-api-components.yaml) | 2.5 MiB | `other` |
+| [cluster-template-development-mp.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/cluster-template-development-mp.yaml) | 926 B | `other` |
+| [cluster-template-development.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/cluster-template-development.yaml) | 932 B | `other` |
+| [cluster-template-in-memory.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/cluster-template-in-memory.yaml) | 634 B | `other` |
+| [clusterclass-in-memory.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterclass-in-memory.yaml) | 4.7 KiB | `other` |
+| [clusterclass-quick-start.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterclass-quick-start.yaml) | 12.3 KiB | `other` |
+| [clusterctl-darwin-amd64](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterctl-darwin-amd64) | 35.2 MiB | `native/darwin/x64` |
+| [clusterctl-darwin-arm64](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterctl-darwin-arm64) | 33.1 MiB | `native/darwin/arm64` |
+| [clusterctl-linux-amd64](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterctl-linux-amd64) | 34.6 MiB | `native/linux/x64` |
+| [clusterctl-linux-arm64](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterctl-linux-arm64) | 32.3 MiB | `native/linux/arm64` |
+| [clusterctl-linux-ppc64le](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterctl-linux-ppc64le) | 34.2 MiB | `other` |
+| [clusterctl-windows-amd64.exe](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterctl-windows-amd64.exe) | 35.4 MiB | `native/win/x64` |
+| [control-plane-components.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/control-plane-components.yaml) | 727.1 KiB | `other` |
+| [core-components.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/core-components.yaml) | 1.2 MiB | `other` |
+| [infrastructure-components-development.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/infrastructure-components-development.yaml) | 156.9 KiB | `other` |
+| [metadata.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/metadata.yaml) | 1.1 KiB | `other` |
+| [runtime-extension-components-development.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/runtime-extension-components-development.yaml) | 5.4 KiB | `other` |
+| [runtime-sdk-openapi.yaml](https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/runtime-sdk-openapi.yaml) | 269.4 KiB | `other` |
 
 ## Improve this data
 
@@ -98,4 +98,4 @@ Install metadata for cluster-api lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:37:31Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:08:35Z._
