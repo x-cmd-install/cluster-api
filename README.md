@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.15.0` (2026-12-08)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 - **Assets in release**: 19
 
 ## Popularity
 
-- **Stars**: 4,491 · **Forks**: 1,724 · **Open issues**: 3,860 · **Contributors**: 1,042
+- **Stars**: 4,493 · **Forks**: 1,725 · **Open issues**: 3,860 · **Contributors**: 1,042
 
 ## Totals (cumulative)
 
-- **Releases**: 290 · **Merged PRs**: 9512 · **Open PRs**: 28 · **Closed issues**: 3715 · **Open issues**: 145 · **Commits**: 15943
+- **Releases**: 290 · **Merged PRs**: 9520 · **Open PRs**: 28 · **Closed issues**: 3715 · **Open issues**: 145 · **Commits**: 15950
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 6 | 117 | 13 | 5 | 9 | 128 |
-| last60d | 2026-10-10 | 9 | 208 | 16 | 23 | 11 | 313 |
-| 90d | 2026-09-10 | 11 | 307 | 17 | 39 | 13 | 440 |
-| last180d | 2026-06-12 | 26 | 653 | 26 | 67 | 18 | 924 |
-| 360d | 2025-12-14 | 47 | 1171 | 27 | 139 | 30 | 1631 |
-| last720d | 2024-12-19 | 95 | 2344 | 27 | 358 | 59 | 3423 |
+| 30d | 2026-11-10 | 6 | 117 | 13 | 4 | 9 | 135 |
+| last60d | 2026-10-11 | 9 | 216 | 16 | 23 | 11 | 320 |
+| 90d | 2026-09-11 | 11 | 307 | 17 | 39 | 13 | 447 |
+| last180d | 2026-06-13 | 26 | 660 | 26 | 67 | 18 | 931 |
+| 360d | 2025-12-15 | 47 | 1177 | 27 | 139 | 30 | 1638 |
+| last720d | 2024-12-20 | 95 | 2343 | 27 | 357 | 59 | 3425 |
 
 ## Release assets
 
@@ -98,4 +98,4 @@ Install metadata for cluster-api lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:08:35Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:13:02Z._
