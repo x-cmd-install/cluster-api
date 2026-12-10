@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 603656,
       "digest": "sha256:6ff55d1c56f0f1fafdcfebbef129209adf52e345cd1c118740808c3215986bf4",
-      "download_count": 513,
+      "download_count": 1328,
       "created_at": "2026-12-08T15:09:09Z",
       "updated_at": "2026-12-08T15:09:10Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/bootstrap-components.yaml"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2577730,
       "digest": "sha256:0c049d80ecbb4c0bd9211481cfc6362ee46c7292a09af5bdef4fb04f324d6747",
-      "download_count": 10,
+      "download_count": 13,
       "created_at": "2026-12-08T15:09:09Z",
       "updated_at": "2026-12-08T15:09:10Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/cluster-api-components.yaml"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 926,
       "digest": "sha256:1f59b93e3c5439a7227d66a3d06a7ac0f584db07bfeee0a85cfa99dff2a45956",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-08T15:09:09Z",
       "updated_at": "2026-12-08T15:09:10Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/cluster-template-development-mp.yaml"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 932,
       "digest": "sha256:7dd5249f22a4ce0fbe667d1c764dd5919775f81847bceb2aa16fc5acb138b99b",
-      "download_count": 9,
+      "download_count": 16,
       "created_at": "2026-12-08T15:09:09Z",
       "updated_at": "2026-12-08T15:09:10Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/cluster-template-development.yaml"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 634,
       "digest": "sha256:95868dc120bb2b1285545e5ac2b060767ee2f140515b4ded6322e5760c31db5f",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-08T15:09:10Z",
       "updated_at": "2026-12-08T15:09:10Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/cluster-template-in-memory.yaml"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4839,
       "digest": "sha256:89c4dd65806f0db9e9f3fb14b3a67fad23ae40a867750db5fdeeea19c4d189f5",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-08T15:09:09Z",
       "updated_at": "2026-12-08T15:09:10Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterclass-in-memory.yaml"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 12596,
       "digest": "sha256:9cc6fb1b38e12a725be71275e67e58faf0520c5add21da72036aaa4113aca9c2",
-      "download_count": 9,
+      "download_count": 16,
       "created_at": "2026-12-08T15:09:09Z",
       "updated_at": "2026-12-08T15:09:10Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterclass-quick-start.yaml"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 36959632,
       "digest": "sha256:d3afdee0c06d376a5fea4ead7b7f1e47e5100c50c84b1a17fe1bcf8a73c19c60",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-08T15:09:09Z",
       "updated_at": "2026-12-08T15:09:12Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterctl-darwin-amd64"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 34696802,
       "digest": "sha256:ffa9143642d544e407f4a5207efc454fdc86e672b658328a45195812cfc7010f",
-      "download_count": 23,
+      "download_count": 44,
       "created_at": "2026-12-08T15:09:09Z",
       "updated_at": "2026-12-08T15:09:12Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterctl-darwin-arm64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 36282530,
       "digest": "sha256:7294fd8af691a586a7b66c300afc8938ff27918ed5e53d95c97e778589b5617c",
-      "download_count": 571,
+      "download_count": 1508,
       "created_at": "2026-12-08T15:09:09Z",
       "updated_at": "2026-12-08T15:09:12Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterctl-linux-amd64"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 33816738,
       "digest": "sha256:dddcdef7cd9cb77583b096bdd379cba5e9b9475be47b67e5b137a8ec4b1bd5e7",
-      "download_count": 47,
+      "download_count": 69,
       "created_at": "2026-12-08T15:09:09Z",
       "updated_at": "2026-12-08T15:09:12Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterctl-linux-arm64"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 37089792,
       "digest": "sha256:6bb45e083baf35a839f548a99eb8a5a1e8fe7c8c598322488e4dfcb95ab98acc",
-      "download_count": 29,
+      "download_count": 68,
       "created_at": "2026-12-08T15:09:09Z",
       "updated_at": "2026-12-08T15:09:13Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterctl-windows-amd64.exe"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 744601,
       "digest": "sha256:ec07568859e5a599213cef8108eb3967c3fb3613304a9b76d43936fdf8e10b6f",
-      "download_count": 467,
+      "download_count": 1271,
       "created_at": "2026-12-08T15:09:09Z",
       "updated_at": "2026-12-08T15:09:10Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/control-plane-components.yaml"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 1229465,
       "digest": "sha256:fe6bc7720ec035bfd3ce5a3daa156e4a9a28a47721856ca6a190a6edadb30a5b",
-      "download_count": 584,
+      "download_count": 1503,
       "created_at": "2026-12-08T15:09:09Z",
       "updated_at": "2026-12-08T15:09:10Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/core-components.yaml"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 160712,
       "digest": "sha256:584366166f68fd1d01d6f05062a24dd6efd24bd1acc4666b135f750d3252236c",
-      "download_count": 196,
+      "download_count": 523,
       "created_at": "2026-12-08T15:09:09Z",
       "updated_at": "2026-12-08T15:09:10Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/infrastructure-components-development.yaml"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 1097,
       "digest": "sha256:82a36f78f0e16b547b23de41e2bceb0e8349de5188ec9eb5f7780b5d8cb5177d",
-      "download_count": 2345,
+      "download_count": 6055,
       "created_at": "2026-12-08T15:09:09Z",
       "updated_at": "2026-12-08T15:09:10Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/metadata.yaml"
