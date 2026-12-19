@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,496 · **Forks**: 1,720 · **Open issues**: 3,862 · **Contributors**: 1,046
+- **Stars**: 4,496 · **Forks**: 1,721 · **Open issues**: 3,863 · **Contributors**: 1,046
 
 ## Totals (cumulative)
 
-- **Releases**: 291 · **Merged PRs**: 9536 · **Open PRs**: 31 · **Closed issues**: 3717 · **Open issues**: 145 · **Commits**: 15968
+- **Releases**: 291 · **Merged PRs**: 9536 · **Open PRs**: 32 · **Closed issues**: 3718 · **Open issues**: 145 · **Commits**: 15968
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 6 | 88 | 19 | 3 | 10 | 101 |
-| last60d | 2026-10-19 | 10 | 208 | 21 | 9 | 11 | 313 |
-| 90d | 2026-09-19 | 12 | 307 | 22 | 37 | 15 | 445 |
-| last180d | 2026-06-21 | 27 | 654 | 30 | 63 | 20 | 909 |
-| 360d | 2025-12-23 | 47 | 1157 | 30 | 136 | 30 | 1607 |
-| last720d | 2024-12-28 | 92 | 2348 | 30 | 355 | 59 | 3420 |
+| 30d | 2026-11-19 | 6 | 88 | 22 | 4 | 9 | 101 |
+| last60d | 2026-10-20 | 10 | 207 | 24 | 10 | 11 | 313 |
+| 90d | 2026-09-20 | 12 | 307 | 25 | 38 | 15 | 445 |
+| last180d | 2026-06-22 | 27 | 652 | 31 | 64 | 20 | 909 |
+| 360d | 2025-12-24 | 47 | 1157 | 31 | 137 | 30 | 1607 |
+| last720d | 2024-12-29 | 92 | 2348 | 31 | 356 | 59 | 3420 |
 
 ## Release assets
 
@@ -98,4 +98,4 @@ Install metadata for cluster-api lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:43:08Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:31:06Z._
