@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.15.1` (2026-12-17)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-21
 - **Assets in release**: 19
 
 ## Popularity
 
-- **Stars**: 4,497 · **Forks**: 1,724 · **Open issues**: 3,864 · **Contributors**: 1,046
+- **Stars**: 4,496 · **Forks**: 1,636 · **Open issues**: 3,864 · **Contributors**: 1,047
 
 ## Totals (cumulative)
 
-- **Releases**: 291 · **Merged PRs**: 9537 · **Open PRs**: 30 · **Closed issues**: 3718 · **Open issues**: 146 · **Commits**: 15970
+- **Releases**: 291 · **Merged PRs**: 9542 · **Open PRs**: 30 · **Closed issues**: 3720 · **Open issues**: 144 · **Commits**: 15980
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 6 | 86 | 20 | 4 | 9 | 71 |
-| last60d | 2026-10-22 | 10 | 201 | 22 | 10 | 12 | 277 |
-| 90d | 2026-09-22 | 12 | 304 | 23 | 37 | 16 | 412 |
-| last180d | 2026-06-24 | 24 | 650 | 29 | 63 | 21 | 895 |
-| 360d | 2025-12-26 | 47 | 1158 | 29 | 137 | 31 | 1594 |
-| last720d | 2024-12-31 | 92 | 2343 | 29 | 356 | 59 | 3417 |
+| 30d | 2026-11-22 | 6 | 89 | 21 | 4 | 9 | 80 |
+| last60d | 2026-10-23 | 10 | 206 | 22 | 10 | 12 | 287 |
+| 90d | 2026-09-23 | 12 | 302 | 23 | 35 | 15 | 422 |
+| last180d | 2026-06-25 | 24 | 652 | 29 | 63 | 20 | 905 |
+| 360d | 2025-12-27 | 47 | 1163 | 29 | 138 | 30 | 1604 |
+| last720d | 2025-01-01 | 92 | 2348 | 29 | 357 | 58 | 3425 |
 
 ## Release assets
 
@@ -98,4 +98,4 @@ Install metadata for cluster-api lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:58:47Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:45:48Z._
