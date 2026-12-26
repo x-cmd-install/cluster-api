@@ -24,6 +24,16 @@ x install cluster-api
 | Makefile | 1,196 | 171 | 297 | 2 |
 | Sh | 1,173 | 769 | 382 | 35 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **6.6 / 10**
+
+评分最低的几项:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (2/10) — badge detected: InProgress
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/kubernetes-sigs/cluster-api>
@@ -38,22 +48,22 @@ x install cluster-api
 
 ## 流行度
 
-- **Star**: 4,496 · **Fork**: 1,635 · **开放 issue**: 3,865 · **贡献者**: 1,047
+- **Star**: 4,496 · **Fork**: 1,633 · **开放 issue**: 3,865 · **贡献者**: 1,047
 
 ## 累计统计
 
-- **发布数**: 291 · **已合并 PR**: 9549 · **开放 PR**: 28 · **已关闭 issue**: 3728 · **开放 issue**: 137 · **提交数**: 15993
+- **发布数**: 291 · **已合并 PR**: 9549 · **开放 PR**: 31 · **已关闭 issue**: 3728 · **开放 issue**: 137 · **提交数**: 15993
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 5 | 68 | 18 | 4 | 8 | 92 |
-| last60d | 2026-10-26 | 10 | 209 | 20 | 9 | 13 | 300 |
-| 90d | 2026-09-26 | 12 | 292 | 21 | 33 | 16 | 435 |
-| last180d | 2026-06-28 | 24 | 654 | 27 | 63 | 21 | 918 |
-| 360d | 2025-12-30 | 47 | 1160 | 27 | 139 | 30 | 1617 |
-| last720d | 2025-01-04 | 92 | 2353 | 27 | 358 | 58 | 3438 |
+| 30d | 2026-11-26 | 5 | 61 | 21 | 3 | 7 | 92 |
+| last60d | 2026-10-27 | 10 | 201 | 23 | 9 | 13 | 300 |
+| 90d | 2026-09-27 | 12 | 292 | 24 | 33 | 16 | 435 |
+| last180d | 2026-06-29 | 24 | 648 | 30 | 62 | 21 | 918 |
+| 360d | 2025-12-31 | 47 | 1159 | 30 | 139 | 30 | 1617 |
+| last720d | 2025-01-05 | 92 | 2353 | 30 | 358 | 58 | 3438 |
 
 ## Release 资产
 
@@ -88,4 +98,4 @@ cluster-api 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T06:35:44Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:19:57Z._
