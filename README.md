@@ -24,16 +24,6 @@ Total: **451,805** lines of code across **1697** files in the top 5 languages.
 | Makefile | 1,196 | 171 | 297 | 2 |
 | Sh | 1,173 | 769 | 382 | 35 |
 
-## OpenSSF Scorecard
-
-Overall score: **6.6 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (2/10) — badge detected: InProgress
-
 ## Source
 
 - **Upstream**: <https://github.com/kubernetes-sigs/cluster-api>
@@ -43,27 +33,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.15.1` (2026-12-17)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-26
 - **Assets in release**: 19
 
 ## Popularity
 
-- **Stars**: 4,496 · **Forks**: 1,633 · **Open issues**: 3,865 · **Contributors**: 1,047
+- **Stars**: 4,496 · **Forks**: 1,634 · **Open issues**: 3,865 · **Contributors**: 1,047
 
 ## Totals (cumulative)
 
-- **Releases**: 291 · **Merged PRs**: 9549 · **Open PRs**: 31 · **Closed issues**: 3728 · **Open issues**: 137 · **Commits**: 15993
+- **Releases**: 291 · **Merged PRs**: 9550 · **Open PRs**: 31 · **Closed issues**: 3728 · **Open issues**: 137 · **Commits**: 15995
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 5 | 61 | 21 | 3 | 7 | 92 |
-| last60d | 2026-10-27 | 10 | 201 | 23 | 9 | 13 | 300 |
-| 90d | 2026-09-27 | 12 | 292 | 24 | 33 | 16 | 435 |
-| last180d | 2026-06-29 | 24 | 648 | 30 | 62 | 21 | 918 |
-| 360d | 2025-12-31 | 47 | 1159 | 30 | 139 | 30 | 1617 |
-| last720d | 2025-01-05 | 92 | 2353 | 30 | 358 | 58 | 3438 |
+| 30d | 2026-11-27 | 5 | 59 | 20 | 3 | 6 | 78 |
+| last60d | 2026-10-28 | 10 | 197 | 23 | 9 | 13 | 241 |
+| 90d | 2026-09-28 | 12 | 290 | 24 | 33 | 16 | 411 |
+| last180d | 2026-06-30 | 24 | 645 | 30 | 61 | 21 | 883 |
+| 360d | 2026-01-01 | 47 | 1160 | 30 | 139 | 30 | 1611 |
+| last720d | 2025-01-06 | 92 | 2354 | 30 | 358 | 58 | 3440 |
 
 ## Release assets
 
@@ -98,4 +88,4 @@ Install metadata for cluster-api lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:19:55Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:08:50Z._
