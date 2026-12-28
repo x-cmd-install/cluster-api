@@ -38,7 +38,7 @@ Total: **451,805** lines of code across **1697** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,496 · **Forks**: 1,634 · **Open issues**: 3,865 · **Contributors**: 1,047
+- **Stars**: 4,496 · **Forks**: 1,635 · **Open issues**: 3,865 · **Contributors**: 1,047
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **451,805** lines of code across **1697** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 5 | 59 | 20 | 3 | 6 | 78 |
-| last60d | 2026-10-28 | 10 | 197 | 23 | 9 | 13 | 241 |
-| 90d | 2026-09-28 | 12 | 290 | 24 | 33 | 16 | 411 |
-| last180d | 2026-06-30 | 24 | 645 | 30 | 61 | 21 | 883 |
-| 360d | 2026-01-01 | 47 | 1160 | 30 | 139 | 30 | 1611 |
-| last720d | 2025-01-06 | 92 | 2354 | 30 | 358 | 58 | 3440 |
+| 30d | 2026-11-28 | 5 | 59 | 19 | 3 | 6 | 78 |
+| last60d | 2026-10-29 | 10 | 195 | 22 | 9 | 13 | 241 |
+| 90d | 2026-09-29 | 12 | 287 | 24 | 32 | 16 | 411 |
+| last180d | 2026-07-01 | 24 | 642 | 30 | 59 | 21 | 883 |
+| 360d | 2026-01-02 | 47 | 1160 | 30 | 139 | 30 | 1611 |
+| last720d | 2025-01-07 | 92 | 2344 | 30 | 357 | 58 | 3440 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for cluster-api lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:08:50Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:03:36Z._
