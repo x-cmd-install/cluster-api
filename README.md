@@ -14,15 +14,25 @@ x install cluster-api
 
 ## Code insight
 
-Total: **452,230** lines of code across **1697** files in the top 5 languages.
+Total: **452,894** lines of code across **1698** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 369,401 | 65,680 | 45,999 | 1341 |
+| Go | 370,065 | 65,761 | 46,083 | 1342 |
 | Yaml | 59,469 | 518 | 500 | 313 |
 | Json | 19,494 | 0 | 0 | 6 |
 | Makefile | 1,196 | 171 | 297 | 2 |
 | Sh | 1,173 | 769 | 382 | 35 |
+
+## OpenSSF Scorecard
+
+Overall score: **6.6 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (2/10) — badge detected: InProgress
 
 ## Source
 
@@ -33,27 +43,27 @@ Total: **452,230** lines of code across **1697** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.15.1` (2026-12-17)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 19
 
 ## Popularity
 
-- **Stars**: 4,505 · **Forks**: 1,638 · **Open issues**: 3,866 · **Contributors**: 1,047
+- **Stars**: 4,506 · **Forks**: 1,639 · **Open issues**: 3,868 · **Contributors**: 1,047
 
 ## Totals (cumulative)
 
-- **Releases**: 291 · **Merged PRs**: 9555 · **Open PRs**: 31 · **Closed issues**: 3728 · **Open issues**: 138 · **Commits**: 16004
+- **Releases**: 291 · **Merged PRs**: 9558 · **Open PRs**: 33 · **Closed issues**: 3729 · **Open issues**: 139 · **Commits**: 16007
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 5 | 63 | 20 | 3 | 7 | 86 |
-| last60d | 2026-10-31 | 10 | 196 | 22 | 7 | 14 | 250 |
-| 90d | 2026-10-01 | 12 | 283 | 24 | 31 | 17 | 420 |
-| last180d | 2026-07-03 | 24 | 637 | 30 | 59 | 22 | 892 |
-| 360d | 2026-01-04 | 47 | 1165 | 30 | 139 | 31 | 1620 |
-| last720d | 2025-01-09 | 92 | 2345 | 30 | 355 | 59 | 3436 |
+| 30d | 2026-12-01 | 5 | 63 | 20 | 2 | 9 | 89 |
+| last60d | 2026-11-01 | 10 | 198 | 24 | 7 | 15 | 253 |
+| 90d | 2026-10-02 | 12 | 283 | 26 | 32 | 18 | 423 |
+| last180d | 2026-07-04 | 24 | 640 | 32 | 60 | 23 | 895 |
+| 360d | 2026-01-05 | 47 | 1167 | 32 | 140 | 32 | 1623 |
+| last720d | 2025-01-10 | 92 | 2336 | 32 | 355 | 60 | 3436 |
 
 ## Release assets
 
@@ -88,4 +98,4 @@ Install metadata for cluster-api lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:55:16Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:57:26Z._
